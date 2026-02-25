@@ -1,0 +1,35 @@
+/* Splash screen */
+.splash {
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	background: linear-gradient(135deg,  #1A1A1A 50%,#E63946 500%);
+	color: #fff;
+    
+}
+.splash-inner { text-align: center; padding: 28px }
+.splash .app-title {  font-size: clamp(2rem, 8vw, 4rem); margin: 0;
+animation: pulse-animation 1.9s infinite ease-in-out; background: linear-gradient(135deg, #DC143C 0%, #FFB81C 50%, #8B0000 100%); -webkit-background-clip: text; background-clip: text;
+ -webkit-text-fill-color: transparent; color: transparent; }
+.splash-sub { margin: 8px 0 18px; opacity: 0.9; color: #E0E0E0; }
+.splash-spinner {
+	width: 25px; height: 25px; margin: auto; border-radius: 50%;
+	border: 6px solid rgba(255,255,255,0.12); border-top-color:#DC143c;
+	animation: spin 2s linear infinite;
+}
+
+.splash-skip { margin-top: 10px;background: linear-gradient(135deg, #E63946 0%, #1A1A1A 100%); border: none; padding: 6px; border-radius: 8px; }
+.splash-skip a { color: #e5e6e2; opacity: .9 }
+
+@keyframes spin { to { transform: rotate(360deg) } }
+@keyframes pulse-animation {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.5); 
+    }
+    100% {
+transform: scale(1);
+    }
+}

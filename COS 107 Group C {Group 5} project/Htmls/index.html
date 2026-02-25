@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Streameo — Movie Search</title>
+    <link rel="stylesheet" href="../CSS/style.css" />
+
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .movie-info .movie-title,
+      .movie-info .movie-genre {
+        color: #fff !important;
+        font-size: 0.78rem !important;
+        font-weight: 500;
+        line-height: 1.2;
+        padding: 0;
+        margin: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 60vw;
+      }
+      .movie-info .movie-title {
+        font-weight: 800px;
+      }
+      .movie-info .movie-genre {
+        font-weight: 400;
+        opacity: 0.82;
+      }
+      .movie-card .movie-info {
+        margin-top: 1em;
+      }
+    </style>
+  </head>
+  <body class="homepage-body">
+    <h1 class="app-name">Streameo</h1>
+    <div class="midheader-container splash-skip">
+      <a href="./signin.html">Sign in</a>m
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-left">
+            <h2 class="app-title">Find your favourite movies</h2>
+            <p class="lead" style="color: white">
+              Search and browse movies — fast and simple.
+            </p>
+            <div class="search-bar">
+              <input
+                type="search"
+                onfocus="spop()"
+                placeholder="Search movies, actors, genres..."
+                aria-label="Search movies"
+              />
+              <button aria-label="Search">Search</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Movies for You -->
+      <section class="carousel-section container">
+        <h3 class="section-title">Movies for You</h3>
+        <div class="carousel-container">
+          <button class="carousel-btn carousel-prev">
+            <i class="bx bx-chevron-left"></i>
+          </button>
+          <div class="carousel">
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt1375666/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_1.jpg" alt="Inception Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">INCEPTION</div>
+                <div class="movie-genre">Sci-Fi, Thriller</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt4154796/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_2.jpg"
+                    alt="Avengers Endgame Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">AVENGERS - ENDGAME</div>
+                <div class="movie-genre">Action, Adventure</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt10872600/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_3.jpg"
+                    alt="Spider Man No Way Home Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Spider man - No way home</div>
+                <div class="movie-genre">Action, Adventure</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt7335184/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/Movie_4-_YOU.jpg" alt="YOU Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">YOU</div>
+                <div class="movie-genre">Thriller, Crime</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt21191806/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/Movie_5_-_Back_in_action.jpg"
+                    alt="Back in Action Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">BACK IN ACTION</div>
+                <div class="movie-genre">Comedy, Adventure</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt0441773/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/Movie_6_-_Kung_fu_panda.jpg"
+                    alt="Kung Fu Panda Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">KUNG FU PANDA</div>
+                <div class="movie-genre">Animation, Family</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt5433138/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/Movie_7_-_F9.jpg"
+                    alt="Fast & Furious 9 Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">FAST AND FURIOUS 9</div>
+                <div class="movie-genre">Action, Thriller</div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn carousel-next">
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Top Picks -->
+      <section class="carousel-section container">
+        <h3 class="section-title">Top Picks</h3>
+        <div class="carousel-container">
+          <button class="carousel-btn carousel-prev">
+            <i class="bx bx-chevron-left"></i>
+          </button>
+          <div class="carousel">
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt14205554/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_8.jpg"
+                    alt="KPOP DEMON HUNTERS Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">KPOP DEMON HUNTERS</div>
+                <div class="movie-genre">Animation, Action</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt14961624/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_9.jpg"
+                    alt="THE OLD GUARD 2 Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">THE OLD GUARD 2</div>
+                <div class="movie-genre">Action, Fantasy</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt14123284/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_10.jpg" alt="HAVOC Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">HAVOC</div>
+                <div class="movie-genre">Action, Crime</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt5512710/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_11.jpg" alt="K.O. (2017) Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">K.O. (2017)</div>
+                <div class="movie-genre">Drama, Thriller</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt32757521/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_12.jpg"
+                    alt="The Rip (2026) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">The Rip (2026)</div>
+                <div class="movie-genre">Drama, Sci-Fi</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt21443424/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/Movie_13.jpg"
+                    alt="The Great Flood (2025/2026) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">The Great Flood (2025/2026)</div>
+                <div class="movie-genre">Drama, Thriller</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt30848512/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_14.jpg"
+                    alt="28 Years Later Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">28 Years Later (2025)</div>
+                <div class="movie-genre">Drama, Horror</div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn carousel-next">
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Short Films -->
+      <section class="carousel-section container">
+        <h3 class="section-title">Short Films</h3>
+        <div class="carousel-container">
+          <button class="carousel-btn carousel-prev">
+            <i class="bx bx-chevron-left"></i>
+          </button>
+          <div class="carousel">
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt7631024/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_15.jpg"
+                    alt="What Did Jack Do? (2017) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">What Did Jack Do? (2017)</div>
+                <div class="movie-genre">Short, Crime</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt16968450/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_16.jpg"
+                    alt="The Wonderful Story of Henry Sugar (2023) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">
+                  The Wonderful Story of Henry Sugar (2023)
+                </div>
+                <div class="movie-genre">Short, Comedy</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt11365120/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_17.jpg"
+                    alt="Robin Robin (2021) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Robin Robin (2021)</div>
+                <div class="movie-genre">Animation, Short</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt9472644/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_18.jpg"
+                    alt="Ghosts of Sugar Land (2019) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Ghosts of Sugar Land (2019)</div>
+                <div class="movie-genre">Documentary, Short</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt6073176/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_19.jpg"
+                    alt="The White Helmets (2016) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">The White Helmets (2016)</div>
+                <div class="movie-genre">Documentary, Short</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt7733560/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_20.jpg" alt="Zion (2018) Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Zion (2018)</div>
+                <div class="movie-genre">Documentary, Short</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt9561862/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_21.jpg"
+                    alt="Love, Death & Robots (2019–) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Love, Death & Robots (2019–)</div>
+                <div class="movie-genre">Animation, Sci-Fi</div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn carousel-next">
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Things You Might Like -->
+      <section class="carousel-section container">
+        <h3 class="section-title">Things You Might Like</h3>
+        <div class="carousel-container">
+          <button class="carousel-btn carousel-prev">
+            <i class="bx bx-chevron-left"></i>
+          </button>
+          <div class="carousel">
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt10366206/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_22.jpg"
+                    alt="John Wick: Chapter 4 (2023) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">John Wick: Chapter 4 (2023)</div>
+                <div class="movie-genre">Action, Thriller</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt9603208/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_23.jpg"
+                    alt="Mission: Impossible – The Final Reckoning (2025) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">
+                  Mission: Impossible – The Final Reckoning (2025)
+                </div>
+                <div class="movie-genre">Action, Adventure</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt1745960/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_24.jpg"
+                    alt="Top Gun: Maverick (2022) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Top Gun: Maverick (2022)</div>
+                <div class="movie-genre">Action, Drama</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt21235248/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_25.jpg"
+                    alt="Ghostbusters: Frozen Empire (2024) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">
+                  Ghostbusters: Frozen Empire (2024)
+                </div>
+                <div class="movie-genre">Comedy, Fantasy</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt15239678/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_26.jpg"
+                    alt="Dune: Part Two (2024) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Dune: Part Two (2024)</div>
+                <div class="movie-genre">Action, Adventure</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt2250912/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_27.jpg"
+                    alt="Spider-Man: Homecoming (2017) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Spider-Man: Homecoming (2017)</div>
+                <div class="movie-genre">Action, Adventure</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt30141680/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_28.jpg"
+                    alt="A Tribe Called Judah (2023) Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">A Tribe Called Judah (2023)</div>
+                <div class="movie-genre">Comedy, Drama</div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn carousel-next">
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- TV Shows -->
+      <section class="carousel-section container">
+        <h3 class="section-title">TV Shows</h3>
+        <div class="carousel-container">
+          <button class="carousel-btn carousel-prev">
+            <i class="bx bx-chevron-left"></i>
+          </button>
+          <div class="carousel">
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt2442760/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_29.jpg"
+                    alt="Peaky Blinders Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Peaky Blinders (2013–2022)</div>
+                <div class="movie-genre">Crime, Drama</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt4574334/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_30.jpg"
+                    alt="Stranger Things Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Stranger Things (2016–)</div>
+                <div class="movie-genre">Drama, Fantasy</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt2560140/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_31.jpg"
+                    alt="Attack on Titan Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Attack on Titan (2013–2023)</div>
+                <div class="movie-genre">Animation, Action</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt1830379/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_32.jpg" alt="Top Boy Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Top Boy (2011–2023)</div>
+                <div class="movie-genre">Crime, Drama</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt16283758/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_33.jpg" alt="Supacell Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Supacell (2024–)</div>
+                <div class="movie-genre">Drama, Sci-Fi</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt0898266/" target="_blank">
+                <div class="poster">
+                  <img
+                    src="../Images/movie_34.jpg"
+                    alt="The Big Bang Theory Poster"
+                  />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">The Big Bang Theory (2007–2019)</div>
+                <div class="movie-genre">Comedy, Romance</div>
+              </div>
+            </article>
+            <article class="movie-card">
+              <a href="https://www.imdb.com/title/tt13036428/" target="_blank">
+                <div class="poster">
+                  <img src="../Images/movie_35.jpg" alt="Bel-Air Poster" />
+                </div>
+              </a>
+              <div class="movie-info">
+                <div class="movie-title">Bel-Air (2022–2025)</div>
+                <div class="movie-genre">Drama</div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn carousel-next">
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>&copy; 2026 Streameo — Built by COS 107 Group C</small>
+      </div>
+    </footer>
+    <script>
+      const outer = document.getElementById("search-container"),
+        inner = document.getElementById("search-wrapper");
+      if (outer && inner) {
+        outer.addEventListener("click", function () {
+          outer.classList.remove("show");
+          document.body.style.overflow = "auto";
+        });
+        inner.addEventListener("click", function (e) {
+          e.stopPropagation();
+        });
+        function spop() {
+          outer.classList.add("show");
+          document.body.style.overflow = "hidden";
+          window.scrollTo({ top: 0 });
+        }
+      }
+
+      var C = document.querySelectorAll(".carousel-container");
+      for (var i = 0; i < C.length; i++) {
+        (function (c) {
+          var car = c.querySelector(".carousel"),
+            p = c.querySelector(".carousel-prev"),
+            n = c.querySelector(".carousel-next");
+          if (p && n && car) {
+            p.addEventListener("click", function () {
+              car.scrollBy({ left: -220, behavior: "smooth" });
+            });
+            n.addEventListener("click", function () {
+              car.scrollBy({ left: 220, behavior: "smooth" });
+            });
+          }
+        })(C[i]);
+      }
+    </script>
+  </body>
+</html>

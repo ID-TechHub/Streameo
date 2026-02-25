@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign In — Streameo</title>
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body class="signin-body">
+    <form class="signin-form">
+      <img
+        src="../Images/1000573757-removebg-preview.png"
+        alt="Streameo Logo"
+        class="logo"
+      />
+      <h2>Sign In to Streameo</h2>
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="username"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="your@email.com"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          placeholder="••••••••"
+        />
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-primary"
+        style="width: 100%; margin-top: 24px"
+      >
+        Sign In
+      </button>
+
+      <div class="signin-link">
+        <p>
+          Don't have an account? <a href="./index.html">Continue as Guest</a>
+        </p>
+      </div>
+    </form>
+
+    <script>
+      document.querySelector(".signin-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Welcome! Signing you in...");
+        window.location.href = "../index.html";
+      });
+    </script>
+  </body>
+</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign In — Streameo</title>
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body class="signin-body">
+    <form class="signin-form">
+      <img
+        src="../Images/1000573757-removebg-preview.png"
+        alt="Streameo Logo"
+        class="logo"
+      />
+      <h2>Sign In to Streameo</h2>
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          required
+          placeholder="username"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="your@email.com"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          placeholder="••••••••"
+        />
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-primary"
+        style="width: 100%; margin-top: 24px"
+      >
+        Sign In
+      </button>
+
+      <div class="signin-link">
+        <p>
+          Don't have an account? <a href="./index.html">Continue as Guest</a>
+        </p>
+      </div>
+    </form>
+
+    <script>
+      document
+        .querySelector(".signin-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const username = document.getElementById("username").value;
+          if (username.trim() === "") {
+            alert("Please enter your username.");
+            return;
+          }
+          // Store the username so index.html can access it
+          localStorage.setItem("streameo_signedInUser", username);
+          // Redirect to the homepage (index.html) in the correct parent directory
+          window.location.href = "./index.html";
+        });
+    </script>
+  </body>
+</html>
